@@ -1,0 +1,4 @@
+Birds
+Drones
+cnn_raw
+detection

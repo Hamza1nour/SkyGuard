@@ -1,0 +1,5 @@
+train: D:/project/drone/data/detection/drone_dataset/train/images
+val: D:/project/drone/data/detection/drone_dataset/valid/images
+
+nc: 1
+names: ["drone"]
